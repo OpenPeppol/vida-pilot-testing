@@ -100,7 +100,7 @@ As such, the seller and buyer are located in the same EU member state.</cbc:Note
 		</cac:DeliveryLocation>
 		<cac:DeliveryParty>
 			<cac:PartyName>
-				<cbc:Name>Ostaja Finland Oy (Delivery to buyer main address - country BT-80 must be specified for ICS)</cbc:Name>
+				<cbc:Name>Ostaja Finland Oy</cbc:Name>
 			</cac:PartyName>
 		</cac:DeliveryParty>
 	</cac:Delivery>
@@ -112,7 +112,7 @@ As such, the seller and buyer are located in the same EU member state.</cbc:Note
 		</cac:PayeeFinancialAccount>
 	</cac:PaymentMeans>
 	<cac:PaymentTerms>
-		<cbc:Note>Please remit your payment of 714,00 â‚¬ before 12.03.2026.</cbc:Note>
+		<cbc:Note>Please remit your payment of 714,00 € before 12.03.2026.</cbc:Note>
 	</cac:PaymentTerms>
 	<cac:TaxTotal>
 		<cbc:TaxAmount currencyID="EUR">0</cbc:TaxAmount>

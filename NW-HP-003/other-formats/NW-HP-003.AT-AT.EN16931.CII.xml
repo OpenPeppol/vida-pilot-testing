@@ -247,7 +247,7 @@ Used by example only in this invoice</ram:Description>
 		</ram:ApplicableHeaderTradeAgreement>
 		<ram:ApplicableHeaderTradeDelivery>
 			<ram:ShipToTradeParty>
-				<ram:Name>Österr. Abnehmer GmbH (Delivery to buyer main address - country BT-80 must be specified for ICS)</ram:Name>
+				<ram:Name>Österr. Abnehmer GmbH</ram:Name>
 				<ram:PostalTradeAddress>
 					<ram:PostcodeCode>1070</ram:PostcodeCode>
 					<ram:LineOne>Mariahilfer Str. 88</ram:LineOne>

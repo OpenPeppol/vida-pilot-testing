@@ -246,7 +246,7 @@ Used by example only in this invoice</ram:Description>
 		</ram:ApplicableHeaderTradeAgreement>
 		<ram:ApplicableHeaderTradeDelivery>
 			<ram:ShipToTradeParty>
-				<ram:Name>Køber Danmark ApS (Delivery to buyer main address - country BT-80 must be specified for ICS)</ram:Name>
+				<ram:Name>Køber Danmark ApS</ram:Name>
 				<ram:PostalTradeAddress>
 					<ram:PostcodeCode>1100</ram:PostcodeCode>
 					<ram:LineOne>Strøget 47</ram:LineOne>

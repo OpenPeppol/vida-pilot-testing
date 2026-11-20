@@ -248,7 +248,7 @@ Used by example only in this invoice</ram:Description>
 		</ram:ApplicableHeaderTradeAgreement>
 		<ram:ApplicableHeaderTradeDelivery>
 			<ram:ShipToTradeParty>
-				<ram:Name>Dublin Purchasing Ltd (Delivery to buyer main address - country BT-80 must be specified for ICS)</ram:Name>
+				<ram:Name>Dublin Purchasing Ltd</ram:Name>
 				<ram:PostalTradeAddress>
 					<ram:PostcodeCode>D02 HE10</ram:PostcodeCode>
 					<ram:LineOne>45 Grafton Street</ram:LineOne>

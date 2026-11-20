@@ -249,7 +249,7 @@ Used by example only in this invoice</ram:Description>
 		</ram:ApplicableHeaderTradeAgreement>
 		<ram:ApplicableHeaderTradeDelivery>
 			<ram:ShipToTradeParty>
-				<ram:Name>Kjøper Norge AS (Delivery to buyer main address - country BT-80 must be specified for ICS)</ram:Name>
+				<ram:Name>Kjøper Norge AS</ram:Name>
 				<ram:PostalTradeAddress>
 					<ram:PostcodeCode>0159</ram:PostcodeCode>
 					<ram:LineOne>Karl Johans gate 25</ram:LineOne>

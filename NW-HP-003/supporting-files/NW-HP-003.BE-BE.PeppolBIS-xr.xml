@@ -10,7 +10,7 @@
    <xr:Contract_reference xr:id="BT-12" xr:src="/Invoice/cac:ContractDocumentReference/cbc:ID">Contract ABC</xr:Contract_reference>
    <xr:Purchase_order_reference xr:id="BT-13" xr:src="/Invoice/cac:OrderReference/cbc:ID">PO-54321</xr:Purchase_order_reference>
    <xr:Sales_order_reference xr:id="BT-14" xr:src="/Invoice/cac:OrderReference/cbc:SalesOrderID">Order #456789</xr:Sales_order_reference>
-   <xr:Payment_terms xr:id="BT-20" xr:src="/Invoice/cac:PaymentTerms/cbc:Note">Please remit your payment of 2.315,31 â‚¬ before 12.03.2026.</xr:Payment_terms>
+   <xr:Payment_terms xr:id="BT-20" xr:src="/Invoice/cac:PaymentTerms/cbc:Note">Please remit your payment of 2.315,31 € before 12.03.2026.</xr:Payment_terms>
    <xr:INVOICE_NOTE xr:id="BG-1" xr:src="/Invoice">
       <xr:Invoice_note xr:id="BT-22" xr:src="/Invoice/cbc:Note">FICTITIOUS INVOICE - DO NOT PAY - DO NOT USE IN TAX RETURNS!
 This is a generic sample invoice to cover a "regular" domestic invoicing use case, applying the ViDA reporting rules as if they were national law.
@@ -92,7 +92,7 @@ As such, the seller and buyer are located in the same EU member state.</xr:Invoi
    </xr:BUYER>
    <xr:DELIVERY_INFORMATION xr:id="BG-13" xr:src="/Invoice/cac:Delivery">
       <xr:Deliver_to_party_name xr:id="BT-70"
-                                xr:src="/Invoice/cac:Delivery/cac:DeliveryParty/cac:PartyName/cbc:Name">Belga Aankoper / Belga Acheteur BV/SRL (Delivery to buyer main address - country BT-80 must be specified for ICS)</xr:Deliver_to_party_name>
+                                xr:src="/Invoice/cac:Delivery/cac:DeliveryParty/cac:PartyName/cbc:Name">Belga Aankoper / Belga Acheteur BV/SRL</xr:Deliver_to_party_name>
       <xr:Actual_delivery_date xr:id="BT-72" xr:src="/Invoice/cac:Delivery/cbc:ActualDeliveryDate">2026-01-31</xr:Actual_delivery_date>
       <xr:DELIVER_TO_ADDRESS xr:id="BG-15"
                              xr:src="/Invoice/cac:Delivery/cac:DeliveryLocation/cac:Address">
