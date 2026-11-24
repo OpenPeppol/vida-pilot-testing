@@ -1,0 +1,28 @@
+﻿<?xml version="1.0" encoding="utf-8"?><?vaxTimestamp 2026-11-19T16:20:06?><?vaxDocId c4239422-e_414D296E?>
+<?mySupplyNote The following 4 process Instructions has been added by mySupply ApS for Endpoint mapping.?>
+<?MessageRecipientId 000152-c2c3?>
+<?MessageRecipientType 0242?>
+<?MessageSenderId 001111?>
+<?MessageSenderType 0242?>
+<ApplicationResponse xmlns:cec="urn:oasis:names:specification:ubl:schema:xsd:CommonExtensionComponents-2" xmlns:cbc="urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2" xmlns:cac="urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2" xmlns="urn:oasis:names:specification:ubl:schema:xsd:ApplicationResponse-2">
+  <cbc:CustomizationID>urn:peppol:edec:mls:1.0</cbc:CustomizationID>
+  <cbc:ProfileID>urn:peppol:edec:mls</cbc:ProfileID>
+  <cbc:ID>e83af675-3f0c-4d76-9bd8-d612e9cefe51</cbc:ID>
+  <cbc:IssueDate>2026-11-19</cbc:IssueDate>
+  <cbc:IssueTime>15:19:41.969729006Z</cbc:IssueTime>
+  <cac:SenderParty>
+    <cbc:EndpointID schemeID="0242">001111</cbc:EndpointID>
+  </cac:SenderParty>
+  <cac:ReceiverParty>
+    <cbc:EndpointID schemeID="0242">000152-c2c3</cbc:EndpointID>
+  </cac:ReceiverParty>
+  <cac:DocumentResponse>
+    <cac:Response>
+      <cbc:ResponseCode>AP</cbc:ResponseCode>
+      <cbc:Description>The corresponding document has been Accepted</cbc:Description>
+    </cac:Response>
+    <cac:DocumentReference>
+      <cbc:ID>bb67d2e5-9f02-4f0f-aedf-ea59906c2bc7</cbc:ID>
+    </cac:DocumentReference>
+  </cac:DocumentResponse>
+</ApplicationResponse>
