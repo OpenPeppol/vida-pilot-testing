@@ -40,7 +40,7 @@ As such, the seller is located outside the EU/EEA and the buyer is located in a 
 				</cac:Country>
 			</cac:PostalAddress>
 			<cac:PartyTaxScheme>
-				<cbc:CompanyID>US123456789</cbc:CompanyID>
+				<cbc:CompanyID>US12-3456789</cbc:CompanyID>
 				<cac:TaxScheme>
 					<cbc:ID>TAX</cbc:ID>
 				</cac:TaxScheme>

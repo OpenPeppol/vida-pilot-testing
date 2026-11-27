@@ -107,7 +107,7 @@ As such, the seller is located outside the EU/EEA and the buyer is located in a 
 					<ram:URIID schemeID="9913">001109-vidapilot.0845123000014</ram:URIID>
 				</ram:URIUniversalCommunication>
 				<ram:SpecifiedTaxRegistration>
-					<ram:ID schemeID="FC">US123456789</ram:ID>
+					<ram:ID schemeID="FC">US12-3456789</ram:ID>
 				</ram:SpecifiedTaxRegistration>
 			</ram:SellerTradeParty>
 			<ram:BuyerTradeParty>

@@ -28,7 +28,7 @@ As such, the seller is located outside the EU/EEA and the buyer is located in a 
                             xr:src="/Invoice/cac:AccountingSupplierParty/cac:Party/cac:PartyIdentification/cbc:ID"
                             scheme_identifier="0088">0845123000014</xr:Seller_identifier>
       <xr:Seller_tax_registration_identifier xr:id="BT-32"
-                                             xr:src="/Invoice/cac:AccountingSupplierParty/cac:Party/cac:PartyTaxScheme/cbc:CompanyID">US123456789</xr:Seller_tax_registration_identifier>
+                                             xr:src="/Invoice/cac:AccountingSupplierParty/cac:Party/cac:PartyTaxScheme/cbc:CompanyID">US12-3456789</xr:Seller_tax_registration_identifier>
       <xr:Seller_electronic_address xr:id="BT-34"
                                     xr:src="/Invoice/cac:AccountingSupplierParty/cac:Party/cbc:EndpointID"
                                     scheme_identifier="9913">001109-vidapilot.0845123000014</xr:Seller_electronic_address>
