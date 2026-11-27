@@ -1,4 +1,4 @@
-# NW-HP-009-RC (Acquisition of Services from a Foreign Business)
+# NW-HP-009-RC (Reverse Charge for Services from a Foreign Business)
 
 Files `NW-HP-009-RC.AA-BB.PeppolBIS.xml` implement a basic testing scenario for trade with non-EU/EEA businesses for **acquisition of services rendered by a business from a 3rd country** of services, where the VAT rate indicated is 0% because the buying trading partner is established in a ViDA jurisdiction, but the seller is not.
 
@@ -8,8 +8,8 @@ Files `NW-HP-009-RC.AA-BB.PeppolBIS.xml` implement a basic testing scenario for 
 
 This test scenario serves to execute the basic **network "happy path"** of an **import invoice for services**.
 
-The scenario simulates B2B import and export transactions within the ViDA framework.  
-For import, a seller from outside the ViDA jurisdiction delivers services to a buyer under the ViDA regulations. The invoice does not charge VAT as the place of supply is deemed to be in the EU/EEA and therefore uses using reverse charge.
+The scenario simulates B2B import transaction of services within the ViDA framework.  
+A seller from outside the ViDA jurisdiction delivers services to a buyer under the ViDA regulations. The invoice does not charge VAT as the place of supply is deemed to be in the EU/EEA and therefore uses using reverse charge.
 
 > [!NOTE]
 > Import invoices do not fall under the ViDA reporting obligations, even though they are using the `AE` VAT category. Still, for the purposes of this Pilot test, the choreography assumes that the ViDA-related trading partner extracts and sends a TDD to its relevant tax authority.  
@@ -22,7 +22,7 @@ The invoice uses the Peppol BIS Billing 3.0 profile.
 ### The Participants
 *   The **Seller (Accounting Supplier Party):** is a foreign company (`US`) and indicated by the first country code in the filename (`AA`).  
 > [!NOTE]
-> For the sake of this Pilot, the seller has registered as a foreign business in an EU country (`DE`) and obtained a VAI-ID. From VAT perspective, this is not required, but would lead to a `C3` TDD without a seller VAT ID (`BT-31`) which is currently ([Peppol TDD v1.1](https://test-docs.peppol.eu/vida/Vida-tdd)) required to generate an Invoice UUID (`TDT-017`)
+> For the sake of this Pilot, the seller has registered as a foreign business in an EU country (`DE`) and obtained a VAT-ID. From VAT perspective, this is not required, but would lead to a `C3` TDD without a seller VAT ID (`BT-31`) which is currently ([Peppol TDD v1.1](https://test-docs.peppol.eu/vida/Vida-tdd)) required to generate an Invoice UUID (`TDT-017`)
 *   **Buyer (Accounting Customer Party):** are available from all participating ViDA countries and indicated by the first country code in the filename (`BB`).  
 *   **Context:** The selling party is always a non-EU/EEA business in this scenario; the buyer is registered in a EU/EEA member states. The chargeable event is a supply of services, therefore triggering reverse charge at the place of business of the buyer.
 

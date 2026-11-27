@@ -6,7 +6,7 @@ Files `NW-HP-009.AA-BB.PeppolBIS.xml` implement a basic testing scenario for tra
 
 ## Purpose of the test scenario
 
-This test scenario serves to execute the basic **network "happy path"** of a **import/export invoice**.
+This test scenario serves to execute the basic **network "happy path"** of an **import/export invoice**.
 
 The scenario simulates B2B import and export transactions within the ViDA framework.   
 For **export**, the seller delivers physical goods and services to a buyer outside any ViDA jurisdiction. The invoice does not charge VAT because the buyer does not fall under ViDA jurisdiction.  
