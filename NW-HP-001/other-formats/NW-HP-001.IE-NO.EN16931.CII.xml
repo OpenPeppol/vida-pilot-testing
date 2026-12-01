@@ -107,7 +107,7 @@ As such, the seller and buyer are located in two different EU member states.</ra
 					<ram:CountryID>IE</ram:CountryID>
 				</ram:PostalTradeAddress>
 				<ram:URIUniversalCommunication>
-					<ram:URIID schemeID="9913">001109-vidapilot.IE9876543T</ram:URIID>
+					<ram:URIID schemeID="9913">001109-vidapilot.ie9876543t</ram:URIID>
 				</ram:URIUniversalCommunication>
 				<ram:SpecifiedTaxRegistration>
 					<ram:ID schemeID="VA">IE9876543T</ram:ID>
@@ -134,7 +134,7 @@ As such, the seller and buyer are located in two different EU member states.</ra
 					<ram:CountryID>NO</ram:CountryID>
 				</ram:PostalTradeAddress>
 				<ram:URIUniversalCommunication>
-					<ram:URIID schemeID="9913">001110-vidapilot.NO234567896MVA</ram:URIID>
+					<ram:URIID schemeID="9913">001110-vidapilot.no234567896mva</ram:URIID>
 				</ram:URIUniversalCommunication>
 				<ram:SpecifiedTaxRegistration>
 					<ram:ID schemeID="VA">NO234567896MVA</ram:ID>

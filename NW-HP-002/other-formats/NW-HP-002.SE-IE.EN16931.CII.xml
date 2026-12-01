@@ -44,7 +44,6 @@ As such, the seller and buyer are located in two different EU member states.</ra
 			<ram:SpecifiedLineTradeSettlement>
 				<ram:ApplicableTradeTax>
 					<ram:TypeCode>VAT</ram:TypeCode>
-					<ram:ExemptionReason>Intra-community supply of services under reverse charge following Art. 196 of Directive 2006/112/EC</ram:ExemptionReason>
 					<ram:CategoryCode>K</ram:CategoryCode>
 					<ram:RateApplicablePercent>0</ram:RateApplicablePercent>
 				</ram:ApplicableTradeTax>
@@ -75,7 +74,6 @@ As such, the seller and buyer are located in two different EU member states.</ra
 			<ram:SpecifiedLineTradeSettlement>
 				<ram:ApplicableTradeTax>
 					<ram:TypeCode>VAT</ram:TypeCode>
-					<ram:ExemptionReason>Intra-community supply of services under reverse charge following Art. 196 of Directive 2006/112/EC</ram:ExemptionReason>
 					<ram:CategoryCode>K</ram:CategoryCode>
 					<ram:RateApplicablePercent>0</ram:RateApplicablePercent>
 				</ram:ApplicableTradeTax>
@@ -109,7 +107,7 @@ As such, the seller and buyer are located in two different EU member states.</ra
 					<ram:CountryID>SE</ram:CountryID>
 				</ram:PostalTradeAddress>
 				<ram:URIUniversalCommunication>
-					<ram:URIID schemeID="9913">001109-vidapilot.SE556123456701</ram:URIID>
+					<ram:URIID schemeID="9913">001109-vidapilot.se556123456701</ram:URIID>
 				</ram:URIUniversalCommunication>
 				<ram:SpecifiedTaxRegistration>
 					<ram:ID schemeID="VA">SE556123456701</ram:ID>
@@ -122,7 +120,7 @@ As such, the seller and buyer are located in two different EU member states.</ra
 					<ram:TradingBusinessName>Dublin Purchasing</ram:TradingBusinessName>
 				</ram:SpecifiedLegalOrganization>
 				<ram:DefinedTradeContact>
-					<ram:PersonName>Siobh√°n Walsh</ram:PersonName>
+					<ram:PersonName>Siobhán Walsh</ram:PersonName>
 					<ram:TelephoneUniversalCommunication>
 						<ram:CompleteNumber>+353 1 496 0987</ram:CompleteNumber>
 					</ram:TelephoneUniversalCommunication>
@@ -137,7 +135,7 @@ As such, the seller and buyer are located in two different EU member states.</ra
 					<ram:CountryID>IE</ram:CountryID>
 				</ram:PostalTradeAddress>
 				<ram:URIUniversalCommunication>
-					<ram:URIID schemeID="9913">001110-vidapilot.IE1234567FA</ram:URIID>
+					<ram:URIID schemeID="9913">001110-vidapilot.ie1234567fa</ram:URIID>
 				</ram:URIUniversalCommunication>
 				<ram:SpecifiedTaxRegistration>
 					<ram:ID schemeID="VA">IE1234567FA</ram:ID>

@@ -72,7 +72,7 @@ As such, the seller and buyer are located in two different EU member states.</cb
 	</cac:AccountingSupplierParty>
 	<cac:AccountingCustomerParty>
 		<cac:Party>
-			<cbc:EndpointID schemeID="9913">001110-vidapilot.NO234567896MVA</cbc:EndpointID>
+			<cbc:EndpointID schemeID="9913">001110-vidapilot.no234567896mva</cbc:EndpointID>
 			<cac:PartyName>
 				<cbc:Name>Kjøper Norge</cbc:Name>
 			</cac:PartyName>

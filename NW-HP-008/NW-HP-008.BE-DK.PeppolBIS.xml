@@ -62,7 +62,7 @@ As such, the seller and buyer are located in two different EU member states.</cb
   </cac:AccountingSupplierParty>
   <cac:AccountingCustomerParty>
     <cac:Party>
-      <cbc:EndpointID schemeID="9913">001110-vidapilot.DK12345674</cbc:EndpointID>
+      <cbc:EndpointID schemeID="9913">001110-vidapilot.dk12345674</cbc:EndpointID>
       <cac:PartyName>
         <cbc:Name>Køber DK</cbc:Name>
       </cac:PartyName>

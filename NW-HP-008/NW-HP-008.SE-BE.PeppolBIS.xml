@@ -28,7 +28,7 @@ As such, the seller and buyer are located in two different EU member states.</cb
   </cac:AdditionalDocumentReference>
   <cac:AccountingSupplierParty>
     <cac:Party>
-      <cbc:EndpointID schemeID="9913">001109-vidapilot.SE556123456701</cbc:EndpointID>
+      <cbc:EndpointID schemeID="9913">001109-vidapilot.se556123456701</cbc:EndpointID>
       <cac:PartyIdentification>
         <cbc:ID>9999-654321</cbc:ID>
       </cac:PartyIdentification>
@@ -62,7 +62,7 @@ As such, the seller and buyer are located in two different EU member states.</cb
   </cac:AccountingSupplierParty>
   <cac:AccountingCustomerParty>
     <cac:Party>
-      <cbc:EndpointID schemeID="9913">001110-vidapilot.BE0765432146</cbc:EndpointID>
+      <cbc:EndpointID schemeID="9913">001110-vidapilot.be0765432146</cbc:EndpointID>
       <cac:PartyName>
         <cbc:Name>Belga Aankoper / Belga Acheteur</cbc:Name>
       </cac:PartyName>

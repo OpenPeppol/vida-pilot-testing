@@ -34,7 +34,7 @@ This invoice is customized to be sent to an 'always rejecting' receiver.</xr:Inv
                                 xr:src="/Invoice/cac:AccountingSupplierParty/cac:Party/cac:PartyTaxScheme/cbc:CompanyID">ATU99887766</xr:Seller_VAT_identifier>
       <xr:Seller_electronic_address xr:id="BT-34"
                                     xr:src="/Invoice/cac:AccountingSupplierParty/cac:Party/cbc:EndpointID"
-                                    scheme_identifier="9913">001109-vidapilot.ATU99887766</xr:Seller_electronic_address>
+                                    scheme_identifier="9913">001109-vidapilot.atu99887766</xr:Seller_electronic_address>
       <xr:SELLER_POSTAL_ADDRESS xr:id="BG-5"
                                 xr:src="/Invoice/cac:AccountingSupplierParty/cac:Party/cac:PostalAddress">
          <xr:Seller_address_line_1 xr:id="BT-35"

@@ -34,7 +34,7 @@ This invoice is customized to be invalid, triggering validation failures.</xr:In
                                 xr:src="/Invoice/cac:AccountingSupplierParty/cac:Party/cac:PartyTaxScheme/cbc:CompanyID">ATU99887766</xr:Seller_VAT_identifier>
       <xr:Seller_electronic_address xr:id="BT-34"
                                     xr:src="/Invoice/cac:AccountingSupplierParty/cac:Party/cbc:EndpointID"
-                                    scheme_identifier="9913">001109-vidapilot.ATU99887766</xr:Seller_electronic_address>
+                                    scheme_identifier="9913">001109-vidapilot.atu99887766</xr:Seller_electronic_address>
       <xr:SELLER_POSTAL_ADDRESS xr:id="BG-5"
                                 xr:src="/Invoice/cac:AccountingSupplierParty/cac:Party/cac:PostalAddress">
          <xr:Seller_address_line_1 xr:id="BT-35"
@@ -65,7 +65,7 @@ This invoice is customized to be invalid, triggering validation failures.</xr:In
                                xr:src="/Invoice/cac:AccountingCustomerParty/cac:Party/cac:PartyTaxScheme/cbc:CompanyID">NO234567896MVA</xr:Buyer_VAT_identifier>
       <xr:Buyer_electronic_address xr:id="BT-49"
                                    xr:src="/Invoice/cac:AccountingCustomerParty/cac:Party/cbc:EndpointID"
-                                   scheme_identifier="9913">001110-vidapilot.NO234567896MVA</xr:Buyer_electronic_address>
+                                   scheme_identifier="9913">001110-vidapilot.no234567896mva</xr:Buyer_electronic_address>
       <xr:BUYER_POSTAL_ADDRESS xr:id="BG-8"
                                xr:src="/Invoice/cac:AccountingCustomerParty/cac:Party/cac:PostalAddress">
          <xr:Buyer_address_line_1 xr:id="BT-50"
@@ -89,7 +89,7 @@ This invoice is customized to be invalid, triggering validation failures.</xr:In
    </xr:BUYER>
    <xr:DELIVERY_INFORMATION xr:id="BG-13" xr:src="/Invoice/cac:Delivery">
       <xr:Deliver_to_party_name xr:id="BT-70"
-                                xr:src="/Invoice/cac:Delivery/cac:DeliveryParty/cac:PartyName/cbc:Name">Kjøper Norge AS (Delivery to buyer main address - country BT-80 must be specified for ICS)</xr:Deliver_to_party_name>
+                                xr:src="/Invoice/cac:Delivery/cac:DeliveryParty/cac:PartyName/cbc:Name">Kjøper Norge AS</xr:Deliver_to_party_name>
       <xr:Actual_delivery_date xr:id="BT-72" xr:src="/Invoice/cac:Delivery/cbc:ActualDeliveryDate">2026-01-31</xr:Actual_delivery_date>
       <xr:DELIVER_TO_ADDRESS xr:id="BG-15"
                              xr:src="/Invoice/cac:Delivery/cac:DeliveryLocation/cac:Address">

@@ -28,7 +28,7 @@ As such, the seller and buyer are located in two different EU member states.</cb
   </cac:AdditionalDocumentReference>
   <cac:AccountingSupplierParty>
     <cac:Party>
-      <cbc:EndpointID schemeID="9913">001109-vidapilot.ATU99887766</cbc:EndpointID>
+      <cbc:EndpointID schemeID="9913">001109-vidapilot.atu99887766</cbc:EndpointID>
       <cac:PartyIdentification>
         <cbc:ID>9876-2222222</cbc:ID>
       </cac:PartyIdentification>
@@ -62,7 +62,7 @@ As such, the seller and buyer are located in two different EU member states.</cb
   </cac:AccountingSupplierParty>
   <cac:AccountingCustomerParty>
     <cac:Party>
-      <cbc:EndpointID schemeID="9913">001110-vidapilot.SE553456789101</cbc:EndpointID>
+      <cbc:EndpointID schemeID="9913">001110-vidapilot.se553456789101</cbc:EndpointID>
       <cac:PartyName>
         <cbc:Name>Köpare Sverige</cbc:Name>
       </cac:PartyName>

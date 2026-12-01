@@ -24,7 +24,7 @@ This invoice is customized to be invalid, triggering validation failures.</cbc:N
 	</cac:ProjectReference>
 	<cac:AccountingSupplierParty>
 		<cac:Party>
-			<cbc:EndpointID schemeID="9913">001109-vidapilot.NO123456785MVA</cbc:EndpointID>
+			<cbc:EndpointID schemeID="9913">001109-vidapilot.no123456785mva</cbc:EndpointID>
 			<cac:PartyIdentification>
 				<cbc:ID>9876-444444</cbc:ID>
 			</cac:PartyIdentification>
@@ -63,7 +63,7 @@ This invoice is customized to be invalid, triggering validation failures.</cbc:N
 	</cac:AccountingSupplierParty>
 	<cac:AccountingCustomerParty>
 		<cac:Party>
-			<cbc:EndpointID schemeID="9913">001110-vidapilot.IE1234567FA</cbc:EndpointID>
+			<cbc:EndpointID schemeID="9913">001110-vidapilot.ie1234567fa</cbc:EndpointID>
 			<cac:PartyIdentification>
 				<cbc:ID>123-55-123</cbc:ID>
 			</cac:PartyIdentification>
@@ -88,7 +88,7 @@ This invoice is customized to be invalid, triggering validation failures.</cbc:N
 				<cbc:RegistrationName>Dublin Purchasing Ltd</cbc:RegistrationName>
 			</cac:PartyLegalEntity>
 			<cac:Contact>
-				<cbc:Name>Siobh√°n Walsh</cbc:Name>
+				<cbc:Name>Siobhán Walsh</cbc:Name>
 				<cbc:Telephone>+353 1 496 0987</cbc:Telephone>
 				<cbc:ElectronicMail>swalsh@dublin-purchasing.ie</cbc:ElectronicMail>
 			</cac:Contact>
@@ -108,7 +108,7 @@ This invoice is customized to be invalid, triggering validation failures.</cbc:N
 		</cac:DeliveryLocation>
 		<cac:DeliveryParty>
 			<cac:PartyName>
-				<cbc:Name>Dublin Purchasing Ltd (Delivery to buyer main address - country BT-80 must be specified for ICS)</cbc:Name>
+				<cbc:Name>Dublin Purchasing Ltd</cbc:Name>
 			</cac:PartyName>
 		</cac:DeliveryParty>
 	</cac:Delivery>

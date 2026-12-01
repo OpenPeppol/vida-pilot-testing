@@ -24,7 +24,7 @@ This invoice is customized to be invalid, triggering validation failures.</cbc:N
 	</cac:ProjectReference>
 	<cac:AccountingSupplierParty>
 		<cac:Party>
-			<cbc:EndpointID schemeID="9913">001109-vidapilot.DK87654321</cbc:EndpointID>
+			<cbc:EndpointID schemeID="9913">001109-vidapilot.dk87654321</cbc:EndpointID>
 			<cac:PartyIdentification>
 				<cbc:ID>9876-555555</cbc:ID>
 			</cac:PartyIdentification>
@@ -58,7 +58,7 @@ This invoice is customized to be invalid, triggering validation failures.</cbc:N
 	</cac:AccountingSupplierParty>
 	<cac:AccountingCustomerParty>
 		<cac:Party>
-			<cbc:EndpointID schemeID="9913">001110-vidapilot.SE553456789101</cbc:EndpointID>
+			<cbc:EndpointID schemeID="9913">001110-vidapilot.se553456789101</cbc:EndpointID>
 			<cac:PartyName>
 				<cbc:Name>Köpare Sverige</cbc:Name>
 			</cac:PartyName>
