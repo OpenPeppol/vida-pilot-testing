@@ -20,6 +20,7 @@ Seller|FI12345678|Suomi Myynti Oy|FI|Helsinki|9913:001109-vidapilot.FI12345678
 Seller|NO123456785MVA|Norge Salg AS|NO|Oslo|9913:001109-vidapilot.NO123456785MVA
 Seller|DK87654321|Danmark Salg A/S|DK|København V|9913:001109-vidapilot.DK87654321
 Seller|IE9876543T|Irish Sales & Distribution Ltd|IE|Dublin 2|9913:001109-vidapilot.IE9876543T
+Seller|DE234765123*|Peter Seller, Inc.|US|New York|9913:001109-vidapilot.0845123000014
 Buyer|ATU12345679|Österr. Abnehmer GmbH|AT|Wien|9913:001110-vidapilot.ATU12345679
 Buyer|DK12345674|Køber Danmark ApS|DK|København|9913:001110-vidapilot.DK12345674
 Buyer|SE553456789101|Köpare Sverige AB|SE|Stockholm|9913:001110-vidapilot.SE553456789101
@@ -27,6 +28,9 @@ Buyer|BE0765432146|Belga Aankoper / Belga Acheteur BV/SRL|BE|Bruxelles|9913:0011
 Buyer|IE1234567FA|Dublin Purchasing Ltd|IE|Dublin 2|9913:001110-vidapilot.IE1234567FA
 Buyer|FI12345671|Ostaja Finland Oy|FI|Helsinki|9913:001110-vidapilot.FI12345671
 Buyer|NO234567896MVA|Kjøper Norge AS|NO|Oslo|9913:001110-vidapilot.NO234567896MVA
+Buyer|-|Larry Importer, Inc.|US|San Mateo|9913:001110-vidapilot.0012345000010
+
+*\* US-based seller with an EU VAT registration in Germany to invoice B2B services*
 
 ### Scope of fields and records
 
