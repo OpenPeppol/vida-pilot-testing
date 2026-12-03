@@ -24,7 +24,7 @@ As such, the seller and buyer are located in the same EU member state.</cbc:Note
 	</cac:ProjectReference>
 	<cac:AccountingSupplierParty>
 		<cac:Party>
-			<cbc:EndpointID schemeID="9913">001109-vidapilot.NO123456785MVA</cbc:EndpointID>
+			<cbc:EndpointID schemeID="9913">001109-vidapilot.no123456785mva</cbc:EndpointID>
 			<cac:PartyIdentification>
 				<cbc:ID>9876-444444</cbc:ID>
 			</cac:PartyIdentification>
@@ -63,7 +63,7 @@ As such, the seller and buyer are located in the same EU member state.</cbc:Note
 	</cac:AccountingSupplierParty>
 	<cac:AccountingCustomerParty>
 		<cac:Party>
-			<cbc:EndpointID schemeID="9913">001110-vidapilot.NO234567896MVA</cbc:EndpointID>
+			<cbc:EndpointID schemeID="9913">001110-vidapilot.no234567896mva</cbc:EndpointID>
 			<cac:PartyName>
 				<cbc:Name>Kjøper Norge</cbc:Name>
 			</cac:PartyName>

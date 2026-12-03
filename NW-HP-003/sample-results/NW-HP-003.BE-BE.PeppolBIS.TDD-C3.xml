@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<pxs:TaxData xmlns:pxs="urn:peppol:schema:vida-taxdata:1.0" xmlns:cac="urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2" xmlns:cbc="urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2">
+<pxs:TaxData xmlns:cac="urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2" xmlns:pxs="urn:peppol:schema:vida-taxdata:1.0" xmlns:cbc="urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2">
   <cbc:CustomizationID>urn:peppol:taxdata:vida-1</cbc:CustomizationID>
   <cbc:ProfileID>urn:peppol:taxreporting</cbc:ProfileID>
-  <cbc:UUID>59b52e05-a787-4355-ba5d-bac15c3e7a6e</cbc:UUID>
-  <cbc:IssueDate>2026-12-01</cbc:IssueDate>
-  <cbc:IssueTime>16:21:33.57+01:00</cbc:IssueTime>
+  <cbc:UUID>6a555046-973e-4ef2-95b2-38bd8432e124</cbc:UUID>
+  <cbc:IssueDate>2026-12-03</cbc:IssueDate>
+  <cbc:IssueTime>16:45:43.467+01:00</cbc:IssueTime>
   <pxs:TaxDataTypeCode>S</pxs:TaxDataTypeCode>
   <pxs:DocumentScope>D</pxs:DocumentScope>
   <pxs:ReporterRole>C3</pxs:ReporterRole>

@@ -24,7 +24,7 @@ As such, the seller and buyer are located in the same EU member state.</cbc:Note
 	</cac:ProjectReference>
 	<cac:AccountingSupplierParty>
 		<cac:Party>
-			<cbc:EndpointID schemeID="9913">001109-vidapilot.DK87654321</cbc:EndpointID>
+			<cbc:EndpointID schemeID="9913">001109-vidapilot.dk87654321</cbc:EndpointID>
 			<cac:PartyName>
 				<cbc:Name>Danmark Salg</cbc:Name>
 			</cac:PartyName>
@@ -55,7 +55,7 @@ As such, the seller and buyer are located in the same EU member state.</cbc:Note
 	</cac:AccountingSupplierParty>
 	<cac:AccountingCustomerParty>
 		<cac:Party>
-			<cbc:EndpointID schemeID="9913">001110-vidapilot.DK12345674</cbc:EndpointID>
+			<cbc:EndpointID schemeID="9913">001110-vidapilot.dk12345674</cbc:EndpointID>
 			<cac:PartyName>
 				<cbc:Name>Køber DK</cbc:Name>
 			</cac:PartyName>

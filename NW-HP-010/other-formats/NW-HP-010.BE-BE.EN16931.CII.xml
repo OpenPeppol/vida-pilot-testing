@@ -135,7 +135,7 @@ As such, the seller and buyer are located in the same EU member state.</ram:Cont
 					<ram:CountryID>BE</ram:CountryID>
 				</ram:PostalTradeAddress>
 				<ram:URIUniversalCommunication>
-					<ram:URIID schemeID="9913">001110-vidapilot.BE0765432146</ram:URIID>
+					<ram:URIID schemeID="9913">001110-vidapilot.be0765432146</ram:URIID>
 				</ram:URIUniversalCommunication>
 				<ram:SpecifiedTaxRegistration>
 					<ram:ID schemeID="VA">BE0765432146</ram:ID>
