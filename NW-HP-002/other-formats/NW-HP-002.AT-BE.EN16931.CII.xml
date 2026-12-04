@@ -44,7 +44,6 @@ As such, the seller and buyer are located in two different EU member states.</ra
 			<ram:SpecifiedLineTradeSettlement>
 				<ram:ApplicableTradeTax>
 					<ram:TypeCode>VAT</ram:TypeCode>
-					<ram:ExemptionReason>Intra-community supply of services under reverse charge following Art. 196 of Directive 2006/112/EC</ram:ExemptionReason>
 					<ram:CategoryCode>K</ram:CategoryCode>
 					<ram:RateApplicablePercent>0</ram:RateApplicablePercent>
 				</ram:ApplicableTradeTax>
@@ -75,7 +74,6 @@ As such, the seller and buyer are located in two different EU member states.</ra
 			<ram:SpecifiedLineTradeSettlement>
 				<ram:ApplicableTradeTax>
 					<ram:TypeCode>VAT</ram:TypeCode>
-					<ram:ExemptionReason>Intra-community supply of services under reverse charge following Art. 196 of Directive 2006/112/EC</ram:ExemptionReason>
 					<ram:CategoryCode>K</ram:CategoryCode>
 					<ram:RateApplicablePercent>0</ram:RateApplicablePercent>
 				</ram:ApplicableTradeTax>
@@ -109,7 +107,7 @@ As such, the seller and buyer are located in two different EU member states.</ra
 					<ram:CountryID>AT</ram:CountryID>
 				</ram:PostalTradeAddress>
 				<ram:URIUniversalCommunication>
-					<ram:URIID schemeID="9913">001109-vidapilot.ATU99887766</ram:URIID>
+					<ram:URIID schemeID="9913">001109-vidapilot.atu99887766</ram:URIID>
 				</ram:URIUniversalCommunication>
 				<ram:SpecifiedTaxRegistration>
 					<ram:ID schemeID="VA">ATU99887766</ram:ID>
@@ -137,7 +135,7 @@ As such, the seller and buyer are located in two different EU member states.</ra
 					<ram:CountryID>BE</ram:CountryID>
 				</ram:PostalTradeAddress>
 				<ram:URIUniversalCommunication>
-					<ram:URIID schemeID="9913">001110-vidapilot.BE0765432146</ram:URIID>
+					<ram:URIID schemeID="9913">001110-vidapilot.be0765432146</ram:URIID>
 				</ram:URIUniversalCommunication>
 				<ram:SpecifiedTaxRegistration>
 					<ram:ID schemeID="VA">BE0765432146</ram:ID>
@@ -196,7 +194,7 @@ As such, the seller and buyer are located in two different EU member states.</ra
 				<ram:RateApplicablePercent>0</ram:RateApplicablePercent>
 			</ram:ApplicableTradeTax>
 			<ram:SpecifiedTradePaymentTerms>
-				<ram:Description>Please remit your payment of 5.952,00 â‚¬ before 12.03.2026.</ram:Description>
+				<ram:Description>Please remit your payment of 5.952,00 € before 12.03.2026.</ram:Description>
 				<ram:DueDateDateTime>
 					<udt:DateTimeString format="102">20260312</udt:DateTimeString>
 				</ram:DueDateDateTime>

@@ -107,7 +107,7 @@ As such, the seller and buyer are located in the same EU member state.</ram:Cont
 					<ram:CountryID>SE</ram:CountryID>
 				</ram:PostalTradeAddress>
 				<ram:URIUniversalCommunication>
-					<ram:URIID schemeID="9913">001109-vidapilot.SE556123456701</ram:URIID>
+					<ram:URIID schemeID="9913">001109-vidapilot.se556123456701</ram:URIID>
 				</ram:URIUniversalCommunication>
 				<ram:SpecifiedTaxRegistration>
 					<ram:ID schemeID="VA">SE556123456701</ram:ID>
@@ -134,7 +134,7 @@ As such, the seller and buyer are located in the same EU member state.</ram:Cont
 					<ram:CountryID>SE</ram:CountryID>
 				</ram:PostalTradeAddress>
 				<ram:URIUniversalCommunication>
-					<ram:URIID schemeID="9913">001110-vidapilot.SE553456789101</ram:URIID>
+					<ram:URIID schemeID="9913">001110-vidapilot.se553456789101</ram:URIID>
 				</ram:URIUniversalCommunication>
 				<ram:SpecifiedTaxRegistration>
 					<ram:ID schemeID="VA">SE553456789101</ram:ID>

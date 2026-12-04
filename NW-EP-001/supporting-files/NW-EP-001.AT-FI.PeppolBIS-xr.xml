@@ -10,7 +10,7 @@
    <xr:Contract_reference xr:id="BT-12" xr:src="/Invoice/cac:ContractDocumentReference/cbc:ID">Contract ABC</xr:Contract_reference>
    <xr:Purchase_order_reference xr:id="BT-13" xr:src="/Invoice/cac:OrderReference/cbc:ID">PO-54321</xr:Purchase_order_reference>
    <xr:Sales_order_reference xr:id="BT-14" xr:src="/Invoice/cac:OrderReference/cbc:SalesOrderID">Order #456789</xr:Sales_order_reference>
-   <xr:Payment_terms xr:id="BT-20" xr:src="/Invoice/cac:PaymentTerms/cbc:Note">Please remit your payment of 915,00 â‚¬ before 12.03.2026.</xr:Payment_terms>
+   <xr:Payment_terms xr:id="BT-20" xr:src="/Invoice/cac:PaymentTerms/cbc:Note">Please remit your payment of 915,00 € before 12.03.2026.</xr:Payment_terms>
    <xr:INVOICE_NOTE xr:id="BG-1" xr:src="/Invoice">
       <xr:Invoice_note xr:id="BT-22" xr:src="/Invoice/cbc:Note">FICTITIOUS INVOICE - DO NOT PAY - DO NOT USE IN TAX RETURNS!
 This is a generic sample invoice to cover a "regular" invoicing use case in ViDA.
@@ -34,7 +34,7 @@ This invoice is customized to be sent to an 'always rejecting' receiver.</xr:Inv
                                 xr:src="/Invoice/cac:AccountingSupplierParty/cac:Party/cac:PartyTaxScheme/cbc:CompanyID">ATU99887766</xr:Seller_VAT_identifier>
       <xr:Seller_electronic_address xr:id="BT-34"
                                     xr:src="/Invoice/cac:AccountingSupplierParty/cac:Party/cbc:EndpointID"
-                                    scheme_identifier="9913">001109-vidapilot.ATU99887766</xr:Seller_electronic_address>
+                                    scheme_identifier="9913">001109-vidapilot.atu99887766</xr:Seller_electronic_address>
       <xr:SELLER_POSTAL_ADDRESS xr:id="BG-5"
                                 xr:src="/Invoice/cac:AccountingSupplierParty/cac:Party/cac:PostalAddress">
          <xr:Seller_address_line_1 xr:id="BT-35"

@@ -197,7 +197,7 @@ Used by example only in this invoice</ram:Description>
 					<ram:CountryID>DK</ram:CountryID>
 				</ram:PostalTradeAddress>
 				<ram:URIUniversalCommunication>
-					<ram:URIID schemeID="9913">001109-vidapilot.DK87654321</ram:URIID>
+					<ram:URIID schemeID="9913">001109-vidapilot.dk87654321</ram:URIID>
 				</ram:URIUniversalCommunication>
 				<ram:SpecifiedTaxRegistration>
 					<ram:ID schemeID="VA">DK87654321</ram:ID>
@@ -224,7 +224,7 @@ Used by example only in this invoice</ram:Description>
 					<ram:CountryID>DK</ram:CountryID>
 				</ram:PostalTradeAddress>
 				<ram:URIUniversalCommunication>
-					<ram:URIID schemeID="9913">001110-vidapilot.DK12345674</ram:URIID>
+					<ram:URIID schemeID="9913">001110-vidapilot.dk12345674</ram:URIID>
 				</ram:URIUniversalCommunication>
 				<ram:SpecifiedTaxRegistration>
 					<ram:ID schemeID="VA">DK12345674</ram:ID>

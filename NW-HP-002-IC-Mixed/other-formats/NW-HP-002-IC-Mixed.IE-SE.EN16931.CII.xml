@@ -44,7 +44,6 @@ As such, the seller and buyer are located in two different EU member states.</ra
 			<ram:SpecifiedLineTradeSettlement>
 				<ram:ApplicableTradeTax>
 					<ram:TypeCode>VAT</ram:TypeCode>
-					<ram:ExemptionReason>VAT exempt intra-community supply (Article 138 Directive 2006/112/EC) and services under reverse charge following Art. 196 of Directive 2006/112/EC</ram:ExemptionReason>
 					<ram:CategoryCode>K</ram:CategoryCode>
 					<ram:RateApplicablePercent>0</ram:RateApplicablePercent>
 				</ram:ApplicableTradeTax>
@@ -75,7 +74,6 @@ As such, the seller and buyer are located in two different EU member states.</ra
 			<ram:SpecifiedLineTradeSettlement>
 				<ram:ApplicableTradeTax>
 					<ram:TypeCode>VAT</ram:TypeCode>
-					<ram:ExemptionReason>VAT exempt intra-community supply (Article 138 Directive 2006/112/EC) and services under reverse charge following Art. 196 of Directive 2006/112/EC</ram:ExemptionReason>
 					<ram:CategoryCode>K</ram:CategoryCode>
 					<ram:RateApplicablePercent>0</ram:RateApplicablePercent>
 				</ram:ApplicableTradeTax>
@@ -106,7 +104,6 @@ As such, the seller and buyer are located in two different EU member states.</ra
 			<ram:SpecifiedLineTradeSettlement>
 				<ram:ApplicableTradeTax>
 					<ram:TypeCode>VAT</ram:TypeCode>
-					<ram:ExemptionReason>VAT exempt intra-community supply (Article 138 Directive 2006/112/EC) and services under reverse charge following Art. 196 of Directive 2006/112/EC</ram:ExemptionReason>
 					<ram:CategoryCode>K</ram:CategoryCode>
 					<ram:RateApplicablePercent>0</ram:RateApplicablePercent>
 				</ram:ApplicableTradeTax>
@@ -140,7 +137,7 @@ As such, the seller and buyer are located in two different EU member states.</ra
 					<ram:CountryID>IE</ram:CountryID>
 				</ram:PostalTradeAddress>
 				<ram:URIUniversalCommunication>
-					<ram:URIID schemeID="9913">001109-vidapilot.IE9876543T</ram:URIID>
+					<ram:URIID schemeID="9913">001109-vidapilot.ie9876543t</ram:URIID>
 				</ram:URIUniversalCommunication>
 				<ram:SpecifiedTaxRegistration>
 					<ram:ID schemeID="VA">IE9876543T</ram:ID>
@@ -167,7 +164,7 @@ As such, the seller and buyer are located in two different EU member states.</ra
 					<ram:CountryID>SE</ram:CountryID>
 				</ram:PostalTradeAddress>
 				<ram:URIUniversalCommunication>
-					<ram:URIID schemeID="9913">001110-vidapilot.SE553456789101</ram:URIID>
+					<ram:URIID schemeID="9913">001110-vidapilot.se553456789101</ram:URIID>
 				</ram:URIUniversalCommunication>
 				<ram:SpecifiedTaxRegistration>
 					<ram:ID schemeID="VA">SE553456789101</ram:ID>

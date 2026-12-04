@@ -2,9 +2,9 @@
 <pxs:TaxData xmlns:cac="urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2" xmlns:pxs="urn:peppol:schema:vida-taxdata:1.0" xmlns:cbc="urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2">
   <cbc:CustomizationID>urn:peppol:taxdata:vida-1</cbc:CustomizationID>
   <cbc:ProfileID>urn:peppol:taxreporting</cbc:ProfileID>
-  <cbc:UUID>dde3eb48-cb5a-4b03-968d-de4811c8518d</cbc:UUID>
-  <cbc:IssueDate>2026-11-20</cbc:IssueDate>
-  <cbc:IssueTime>19:42:28.872+01:00</cbc:IssueTime>
+  <cbc:UUID>6b61c1a3-54d0-4322-bfdb-804613f9a8f0</cbc:UUID>
+  <cbc:IssueDate>2026-12-01</cbc:IssueDate>
+  <cbc:IssueTime>16:22:23.132+01:00</cbc:IssueTime>
   <pxs:TaxDataTypeCode>S</pxs:TaxDataTypeCode>
   <pxs:DocumentScope>IC</pxs:DocumentScope>
   <pxs:ReporterRole>C3</pxs:ReporterRole>

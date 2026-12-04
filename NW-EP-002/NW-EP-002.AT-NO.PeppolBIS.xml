@@ -24,7 +24,7 @@ This invoice is customized to be invalid, triggering validation failures.</cbc:N
 	</cac:ProjectReference>
 	<cac:AccountingSupplierParty>
 		<cac:Party>
-			<cbc:EndpointID schemeID="9913">001109-vidapilot.ATU99887766</cbc:EndpointID>
+			<cbc:EndpointID schemeID="9913">001109-vidapilot.atu99887766</cbc:EndpointID>
 			<cac:PartyIdentification>
 				<cbc:ID>9876-2222222</cbc:ID>
 			</cac:PartyIdentification>
@@ -58,7 +58,7 @@ This invoice is customized to be invalid, triggering validation failures.</cbc:N
 	</cac:AccountingSupplierParty>
 	<cac:AccountingCustomerParty>
 		<cac:Party>
-			<cbc:EndpointID schemeID="9913">001110-vidapilot.NO234567896MVA</cbc:EndpointID>
+			<cbc:EndpointID schemeID="9913">001110-vidapilot.no234567896mva</cbc:EndpointID>
 			<cac:PartyName>
 				<cbc:Name>Kjøper Norge</cbc:Name>
 			</cac:PartyName>
@@ -100,7 +100,7 @@ This invoice is customized to be invalid, triggering validation failures.</cbc:N
 		</cac:DeliveryLocation>
 		<cac:DeliveryParty>
 			<cac:PartyName>
-				<cbc:Name>Kjøper Norge AS (Delivery to buyer main address - country BT-80 must be specified for ICS)</cbc:Name>
+				<cbc:Name>Kjøper Norge AS</cbc:Name>
 			</cac:PartyName>
 		</cac:DeliveryParty>
 	</cac:Delivery>

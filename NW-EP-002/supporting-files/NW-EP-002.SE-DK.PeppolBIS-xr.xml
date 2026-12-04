@@ -35,7 +35,7 @@ This invoice is customized to be invalid, triggering validation failures.</xr:In
                                 xr:src="/Invoice/cac:AccountingSupplierParty/cac:Party/cac:PartyTaxScheme/cbc:CompanyID">SE556123456701</xr:Seller_VAT_identifier>
       <xr:Seller_electronic_address xr:id="BT-34"
                                     xr:src="/Invoice/cac:AccountingSupplierParty/cac:Party/cbc:EndpointID"
-                                    scheme_identifier="9913">001109-vidapilot.SE556123456701</xr:Seller_electronic_address>
+                                    scheme_identifier="9913">001109-vidapilot.se556123456701</xr:Seller_electronic_address>
       <xr:SELLER_POSTAL_ADDRESS xr:id="BG-5"
                                 xr:src="/Invoice/cac:AccountingSupplierParty/cac:Party/cac:PostalAddress">
          <xr:Seller_address_line_1 xr:id="BT-35"
@@ -66,7 +66,7 @@ This invoice is customized to be invalid, triggering validation failures.</xr:In
                                xr:src="/Invoice/cac:AccountingCustomerParty/cac:Party/cac:PartyTaxScheme/cbc:CompanyID">DK12345674</xr:Buyer_VAT_identifier>
       <xr:Buyer_electronic_address xr:id="BT-49"
                                    xr:src="/Invoice/cac:AccountingCustomerParty/cac:Party/cbc:EndpointID"
-                                   scheme_identifier="9913">001110-vidapilot.DK12345674</xr:Buyer_electronic_address>
+                                   scheme_identifier="9913">001110-vidapilot.dk12345674</xr:Buyer_electronic_address>
       <xr:BUYER_POSTAL_ADDRESS xr:id="BG-8"
                                xr:src="/Invoice/cac:AccountingCustomerParty/cac:Party/cac:PostalAddress">
          <xr:Buyer_address_line_1 xr:id="BT-50"

@@ -85,6 +85,7 @@ As such, the seller and buyer are located in two different EU member states.</ra
 		<ram:ApplicableHeaderTradeAgreement>
 			<ram:BuyerReference>your buyer reference</ram:BuyerReference>
 			<ram:SellerTradeParty>
+				<ram:ID>9876-555555</ram:ID>
 				<ram:Name>Danmark Salg A/S</ram:Name>
 				<ram:SpecifiedLegalOrganization>
 					<ram:ID schemeID="0184">87654321</ram:ID>
@@ -106,7 +107,7 @@ As such, the seller and buyer are located in two different EU member states.</ra
 					<ram:CountryID>DK</ram:CountryID>
 				</ram:PostalTradeAddress>
 				<ram:URIUniversalCommunication>
-					<ram:URIID schemeID="9913">001109-vidapilot.DK87654321</ram:URIID>
+					<ram:URIID schemeID="9913">001109-vidapilot.dk87654321</ram:URIID>
 				</ram:URIUniversalCommunication>
 				<ram:SpecifiedTaxRegistration>
 					<ram:ID schemeID="VA">DK87654321</ram:ID>
@@ -134,7 +135,7 @@ As such, the seller and buyer are located in two different EU member states.</ra
 					<ram:CountryID>FI</ram:CountryID>
 				</ram:PostalTradeAddress>
 				<ram:URIUniversalCommunication>
-					<ram:URIID schemeID="9913">001110-vidapilot.FI12345671</ram:URIID>
+					<ram:URIID schemeID="9913">001110-vidapilot.fi12345671</ram:URIID>
 				</ram:URIUniversalCommunication>
 				<ram:SpecifiedTaxRegistration>
 					<ram:ID schemeID="VA">FI12345671</ram:ID>

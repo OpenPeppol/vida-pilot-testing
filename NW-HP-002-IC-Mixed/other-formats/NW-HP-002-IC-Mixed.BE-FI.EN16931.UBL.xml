@@ -58,7 +58,7 @@ As such, the seller and buyer are located in two different EU member states.</cb
 	</cac:AccountingSupplierParty>
 	<cac:AccountingCustomerParty>
 		<cac:Party>
-			<cbc:EndpointID schemeID="9913">001110-vidapilot.FI12345671</cbc:EndpointID>
+			<cbc:EndpointID schemeID="9913">001110-vidapilot.fi12345671</cbc:EndpointID>
 			<cac:PartyName>
 				<cbc:Name>Ostaja Finland</cbc:Name>
 			</cac:PartyName>
@@ -116,7 +116,7 @@ As such, the seller and buyer are located in two different EU member states.</cb
 		</cac:PayeeFinancialAccount>
 	</cac:PaymentMeans>
 	<cac:PaymentTerms>
-		<cbc:Note>Please remit your payment of 6.258,00 â‚¬ before 12.03.2026.</cbc:Note>
+		<cbc:Note>Please remit your payment of 6.258,00 € before 12.03.2026.</cbc:Note>
 	</cac:PaymentTerms>
 	<cac:TaxTotal>
 		<cbc:TaxAmount currencyID="EUR">0</cbc:TaxAmount>

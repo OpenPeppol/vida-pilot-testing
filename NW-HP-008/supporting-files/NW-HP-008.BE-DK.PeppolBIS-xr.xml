@@ -71,7 +71,7 @@ As such, the seller and buyer are located in two different EU member states.</xr
                                xr:src="/CreditNote/cac:AccountingCustomerParty/cac:Party/cac:PartyTaxScheme/cbc:CompanyID">DK12345674</xr:Buyer_VAT_identifier>
       <xr:Buyer_electronic_address xr:id="BT-49"
                                    xr:src="/CreditNote/cac:AccountingCustomerParty/cac:Party/cbc:EndpointID"
-                                   scheme_identifier="9913">001110-vidapilot.DK12345674</xr:Buyer_electronic_address>
+                                   scheme_identifier="9913">001110-vidapilot.dk12345674</xr:Buyer_electronic_address>
       <xr:BUYER_POSTAL_ADDRESS xr:id="BG-8"
                                xr:src="/CreditNote/cac:AccountingCustomerParty/cac:Party/cac:PostalAddress">
          <xr:Buyer_address_line_1 xr:id="BT-50"
