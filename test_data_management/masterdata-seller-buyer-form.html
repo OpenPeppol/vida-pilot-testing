@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Peppol ViDA Pilot - Masterdata - Seller (BG-4) / Buyer (BG-7) form</title>
+<style>
+  body { font-family: sans-serif; margin: 2em; }
+  table { border-collapse: collapse; width: 100%; table-layout: fixed; margin-bottom: 2em; }
+  caption { text-align: left; font-size: 1.2em; font-weight: bold; padding: .4em 0; }
+  th, td { border: 1px solid #999; padding: 6px 8px; vertical-align: top; text-align: left; overflow-wrap: break-word; }
+  thead th { background: #e8e8e8; }
+  .bg-header th { background: #d0d7e4; }
+  .bt-id { white-space: nowrap; }
+  .desc { color: #444; font-size: .9em; }
+  .secondary, .secondary strong { color: #8a8a8a; }
+  .secondary .desc { color: #a5a5a5; }
+  .usage-note { color: #8a8a8a; font-size: .85em; }
+  .usage-note em { font-style: italic; }
+  #save-bar { margin: 1em 0; font-size: .9em; color: #444; }
+  #save-bar button { margin-left: .5em; }
+  input[type=text] { width: 100%; box-sizing: border-box; }
+  textarea { width: 100%; box-sizing: border-box; height: 100%; }
+  td { height: 100%; }
+  tr { height: 1px; } /* lets rows stretch so textareas can fill the full cell height */
+  table.pair { border: none; margin: 0; width: 100%; }
+  table.pair td { border: none; padding: 0; }
+  table.pair td + td { padding-left: 6px; }
+  .scheme-cell { width: 4em; }
+  .scheme-cell input { width: 4em; }
+</style>
+</head>
+<body>
+<h1>Peppol ViDA Pilot - Masterdata &ndash; SELLER (BG-4) and BUYER (BG-7)</h1>
+<div id="save-bar"><span id="save-status"></span></div>
+<form>
+    <table>
+      <caption>SELLER (BG-4)</caption>
+      <colgroup><col style="width:7%"><col style="width:400px; min-width:400px; max-width:400px"><col style="width:35%"><col style="width:25%"></colgroup>
+      <thead><tr><th>Business Term</th><th>Description</th><th>Value</th><th>Usage note</th></tr></thead>
+      <tbody>
+      <tr>
+        <td class="bt-id">BT-27</td>
+        <td class="bt-desc"><strong>Seller name</strong><br><span class="desc">The full formal name by which the Seller is registered in the national registry of legal entities or as a Taxable person or otherwise trades as a person or persons.</span></td>
+        <td><textarea rows="1" maxlength="100" name="BT-27" id="BT-27" style="resize: vertical;"></textarea></td>
+        <td class="usage-note"></td>
+      </tr>
+      <tr>
+        <td class="bt-id">BT-28</td>
+        <td class="bt-desc"><strong>Seller trading name</strong><br><span class="desc">A name by which the Seller is known, other than Seller name (also known as Business name).</span></td>
+        <td><textarea rows="1" maxlength="100" name="BT-28" id="BT-28" style="resize: vertical;"></textarea></td>
+        <td class="usage-note"><em><strong>BT-28</strong>: This may be used if different from the Seller<br>name.</em></td>
+      </tr>
+      <tr>
+        <td class="bt-id">BT-29<br>(BT-29-1)</td>
+        <td class="bt-desc"><strong>Seller identifier</strong><br><span class="desc">An identification of the Seller. The identification scheme identifier of the Seller identifier.</span></td>
+        <td><table class="pair"><tr><td class="scheme-cell"><input type="text" inputmode="numeric" pattern="[0-9]{4}" maxlength="4" name="BT-29-1" id="BT-29-1" title="Scheme identifier (4-digit number)"></td><td><textarea rows="1" maxlength="100" name="BT-29" id="BT-29" style="resize: vertical;"></textarea></td></tr></table></td>
+        <td class="usage-note"><em><strong>BT-29</strong>: For many systems, the Seller identifier is a<br>key piece of information. Multiple Seller<br>identifiers may be assigned or specified.<br>They may be differentiated by using various<br>identification schemes. If no scheme is<br>specified, it should be known by Buyer and<br>Seller, e.g. a previously exchanged Buyer<br>assigned identifier of the Seller.<br><br><strong>BT-29-1</strong>: If used, the identification scheme identifier<br>shall be chosen from the entries of the list<br>published by the ISO/IEC 6523<br>maintenance agency.</em></td>
+      </tr>
+      <tr>
+        <td class="bt-id">BT-30<br>(BT-30-1)</td>
+        <td class="bt-desc"><strong>Seller legal registration identifier</strong><br><span class="desc">An identifier issued by an official registrar that identifies the Seller as a legal entity or person. The identification scheme identifier of the Seller legal registration identifier.</span></td>
+        <td><table class="pair"><tr><td class="scheme-cell"><input type="text" inputmode="numeric" pattern="[0-9]{4}" maxlength="4" name="BT-30-1" id="BT-30-1" title="Scheme identifier (4-digit number)"></td><td><textarea rows="1" maxlength="100" name="BT-30" id="BT-30" style="resize: vertical;"></textarea></td></tr></table></td>
+        <td class="usage-note"><em><strong>BT-30</strong>: If no identification scheme is specified, it<br>should be known by Buyer and Seller.<br><br><strong>BT-30-1</strong>: If used, the identification scheme shall be<br>chosen from the entries of the list published<br>by the ISO/IEC 6523 maintenance agency.</em></td>
+      </tr>
+      <tr>
+        <td class="bt-id">BT-31</td>
+        <td class="bt-desc"><strong>Seller VAT identifier</strong><br><span class="desc">The Seller&#x27;s VAT identifier (also known as Seller VAT identification number).</span></td>
+        <td><textarea rows="1" maxlength="100" name="BT-31" id="BT-31" style="resize: vertical;"></textarea></td>
+        <td class="usage-note"><em><strong>BT-31</strong>: VAT number prefixed by a country code. A<br>VAT registered Supplier shall include his<br>VAT ID, except when he uses a tax<br>representative.</em></td>
+      </tr>
+      <tr>
+        <td class="bt-id">BT-32</td>
+        <td class="bt-desc"><strong>Seller tax registration identifier</strong><br><span class="desc">The local identification (defined by the Seller’s address) of the Seller for tax purposes or a reference that enables the Seller to state his registered tax status.</span></td>
+        <td><textarea rows="1" maxlength="100" name="BT-32" id="BT-32" style="resize: vertical;"></textarea></td>
+        <td class="usage-note"><em><strong>BT-32</strong>: This information may affect how the Buyer<br>settles the payment (such as for social<br>security fees). E.g. in some countries, if the<br>Seller is not registered as a tax paying<br>entity then the Buyer is required to<br>withhold the amount of the tax and pay it<br>on behalf of the Seller.</em></td>
+      </tr>
+      <tr>
+        <td class="bt-id secondary">BT-33</td>
+        <td class="bt-desc secondary"><strong>Seller additional legal information</strong><br><span class="desc">Additional legal information relevant for the Seller.</span></td>
+        <td><textarea rows="1" maxlength="100" name="BT-33" id="BT-33" style="resize: vertical;"></textarea></td>
+        <td class="usage-note"><em><strong>BT-33</strong>: Such as share capital.</em></td>
+      </tr>
+      <tr>
+        <td class="bt-id">BT-34<br>(BT-34-1)</td>
+        <td class="bt-desc"><strong>Seller electronic address</strong><br><span class="desc">Identifies the Seller&#x27;s electronic address to which the application level response to the invoice may be delivered. The identification scheme identifier of the Seller electronic address.</span></td>
+        <td><table class="pair"><tr><td class="scheme-cell"><input type="text" inputmode="numeric" pattern="[0-9]{4}" maxlength="4" name="BT-34-1" id="BT-34-1" title="Scheme identifier (4-digit number)"></td><td><textarea rows="1" maxlength="100" name="BT-34" id="BT-34" style="resize: vertical;"></textarea></td></tr></table></td>
+        <td class="usage-note"><em><strong>BT-34-1</strong>: The scheme identifier shall be chosen from<br>a list to be maintained by the Connecting<br>Europe Facility.</em></td>
+      </tr>
+      <tr class="bg-header"><th colspan="4">SELLER POSTAL ADDRESS (BG-5)</th></tr>
+      <tr>
+        <td class="bt-id">BT-35</td>
+        <td class="bt-desc"><strong>Seller address line 1</strong><br><span class="desc">The main address line in an address.</span></td>
+        <td><textarea rows="1" maxlength="100" name="BT-35" id="BT-35" style="resize: vertical;"></textarea></td>
+        <td class="usage-note"><em><strong>BT-35</strong>: Usually the street name and number or post<br>office box.</em></td>
+      </tr>
+      <tr>
+        <td class="bt-id secondary">BT-36</td>
+        <td class="bt-desc secondary"><strong>Seller address line 2</strong><br><span class="desc">An additional address line in an address that can be used to give further details supplementing the main line.</span></td>
+        <td><textarea rows="1" maxlength="100" name="BT-36" id="BT-36" style="resize: vertical;"></textarea></td>
+        <td class="usage-note"></td>
+      </tr>
+      <tr>
+        <td class="bt-id">BT-162</td>
+        <td class="bt-desc"><strong>Seller address line 3</strong><br><span class="desc">An additional address line in an address that can be used to give further details supplementing the main line.</span></td>
+        <td><textarea rows="1" maxlength="100" name="BT-162" id="BT-162" style="resize: vertical;"></textarea></td>
+        <td class="usage-note"></td>
+      </tr>
+      <tr>
+        <td class="bt-id secondary">BT-37</td>
+        <td class="bt-desc secondary"><strong>Seller city</strong><br><span class="desc">The common name of the city, town or village, where the Seller address is located.</span></td>
+        <td><textarea rows="1" maxlength="100" name="BT-37" id="BT-37" style="resize: vertical;"></textarea></td>
+        <td class="usage-note"></td>
+      </tr>
+      <tr>
+        <td class="bt-id">BT-38</td>
+        <td class="bt-desc"><strong>Seller post code</strong><br><span class="desc">The identifier for an addressable group of properties according to the relevant postal service.</span></td>
+        <td><textarea rows="1" maxlength="100" name="BT-38" id="BT-38" style="resize: vertical;"></textarea></td>
+        <td class="usage-note"><em><strong>BT-38</strong>: Such as a ZIP code or a post code.</em></td>
+      </tr>
+      <tr>
+        <td class="bt-id">BT-39</td>
+        <td class="bt-desc"><strong>Seller country subdivision</strong><br><span class="desc">The subdivision of a country.</span></td>
+        <td><textarea rows="1" maxlength="100" name="BT-39" id="BT-39" style="resize: vertical;"></textarea></td>
+        <td class="usage-note"><em><strong>BT-39</strong>: Such as a region, a county, a state, a<br>province, etc.</em></td>
+      </tr>
+      <tr>
+        <td class="bt-id">BT-40</td>
+        <td class="bt-desc"><strong>Seller country code</strong><br><span class="desc">A code that identifies the country.</span></td>
+        <td><textarea rows="1" maxlength="100" name="BT-40" id="BT-40" style="resize: vertical;"></textarea></td>
+        <td class="usage-note"><em><strong>BT-40</strong>: If no tax representative is specified, this is<br>the country where VAT is liable. The lists of<br>valid countries are registered with the<br>EN ISO 3166-1 Maintenance agency, “Codes<br>for the representation of names of<br>countries and their subdivisions”.</em></td>
+      </tr>
+      <tr class="bg-header"><th colspan="4">SELLER CONTACT (BG-6)</th></tr>
+      <tr>
+        <td class="bt-id">BT-41</td>
+        <td class="bt-desc"><strong>Seller contact point</strong><br><span class="desc">A contact point for a legal entity or person.</span></td>
+        <td><textarea rows="1" maxlength="100" name="BT-41" id="BT-41" style="resize: vertical;"></textarea></td>
+        <td class="usage-note"><em><strong>BT-41</strong>: Such as person name, contact identification,<br>department or office identification.</em></td>
+      </tr>
+      <tr>
+        <td class="bt-id">BT-42</td>
+        <td class="bt-desc"><strong>Seller contact telephone number</strong><br><span class="desc">A phone number for the contact point.</span></td>
+        <td><textarea rows="1" maxlength="100" name="BT-42" id="BT-42" style="resize: vertical;"></textarea></td>
+        <td class="usage-note"></td>
+      </tr>
+      <tr>
+        <td class="bt-id">BT-43</td>
+        <td class="bt-desc"><strong>Seller contact email address</strong><br><span class="desc">An e-mail address for the contact point.</span></td>
+        <td><textarea rows="1" maxlength="100" name="BT-43" id="BT-43" style="resize: vertical;"></textarea></td>
+        <td class="usage-note"></td>
+      </tr>
+      <tr class="bg-header"><th colspan="4">CREDIT TRANSFER (BG-17)</th></tr>
+      <tr>
+        <td class="bt-id">BT-84</td>
+        <td class="bt-desc"><strong>Payment account identifier</strong><br><span class="desc">A unique identifier of the financial payment account, at a payment service provider, to which payment should be made.</span></td>
+        <td><textarea rows="1" maxlength="100" name="BT-84" id="BT-84" style="resize: vertical;"></textarea></td>
+        <td class="usage-note"><em><strong>BT-84</strong>: Such as IBAN (in case of a SEPA payment)<br>or a national account number.</em></td>
+      </tr>
+      <tr>
+        <td class="bt-id">BT-85</td>
+        <td class="bt-desc"><strong>Payment account name</strong><br><span class="desc">The name of the payment account, at a payment service provider, to which payment should be made.</span></td>
+        <td><textarea rows="1" maxlength="100" name="BT-85" id="BT-85" style="resize: vertical;"></textarea></td>
+        <td class="usage-note"></td>
+      </tr>
+      <tr>
+        <td class="bt-id">BT-86</td>
+        <td class="bt-desc"><strong>Payment service provider identifier</strong><br><span class="desc">An identifier for the payment service provider where a payment account is located.</span></td>
+        <td><textarea rows="1" maxlength="100" name="BT-86" id="BT-86" style="resize: vertical;"></textarea></td>
+        <td class="usage-note"><em><strong>BT-86</strong>: Such as a BIC or a national clearing code<br>where required. No identification scheme<br>to be used.</em></td>
+      </tr>
+      </tbody>
+    </table>
+    <table>
+      <caption>BUYER (BG-7)</caption>
+      <colgroup><col style="width:7%"><col style="width:400px; min-width:400px; max-width:400px"><col style="width:35%"><col style="width:25%"></colgroup>
+      <thead><tr><th>Business Term</th><th>Description</th><th>Value</th><th>Usage note</th></tr></thead>
+      <tbody>
+      <tr>
+        <td class="bt-id">BT-44</td>
+        <td class="bt-desc"><strong>Buyer name</strong><br><span class="desc">The full name of the Buyer.</span></td>
+        <td><textarea rows="1" maxlength="100" name="BT-44" id="BT-44" style="resize: vertical;"></textarea></td>
+        <td class="usage-note"></td>
+      </tr>
+      <tr>
+        <td class="bt-id">BT-45</td>
+        <td class="bt-desc"><strong>Buyer trading name</strong><br><span class="desc">A name by which the Buyer is known, other than Buyer name (also known as Business name).</span></td>
+        <td><textarea rows="1" maxlength="100" name="BT-45" id="BT-45" style="resize: vertical;"></textarea></td>
+        <td class="usage-note"><em><strong>BT-45</strong>: This may be used if different from the<br>Buyer name.</em></td>
+      </tr>
+      <tr>
+        <td class="bt-id">BT-46<br>(BT-46-1)</td>
+        <td class="bt-desc"><strong>Buyer identifier</strong><br><span class="desc">An identifier of the Buyer. The identification scheme identifier of the Buyer identifier.</span></td>
+        <td><table class="pair"><tr><td class="scheme-cell"><input type="text" inputmode="numeric" pattern="[0-9]{4}" maxlength="4" name="BT-46-1" id="BT-46-1" title="Scheme identifier (4-digit number)"></td><td><textarea rows="1" maxlength="100" name="BT-46" id="BT-46" style="resize: vertical;"></textarea></td></tr></table></td>
+        <td class="usage-note"><em><strong>BT-46</strong>: If no scheme is specified, it should be<br>known by Buyer and Seller, e.g. a previously<br>exchanged Seller assigned identifier of the<br>Buyer.<br><br><strong>BT-46-1</strong>: If used, the identification scheme shall be<br>chosen from the entries of the list published<br>by the ISO/IEC 6523 maintenance agency.</em></td>
+      </tr>
+      <tr>
+        <td class="bt-id">BT-47<br>(BT-47-1)</td>
+        <td class="bt-desc"><strong>Buyer legal registration identifier</strong><br><span class="desc">An identifier issued by an official registrar that identifies the Buyer as a legal entity or person. The identification scheme identifier of the Buyer legal registration identifier.</span></td>
+        <td><table class="pair"><tr><td class="scheme-cell"><input type="text" inputmode="numeric" pattern="[0-9]{4}" maxlength="4" name="BT-47-1" id="BT-47-1" title="Scheme identifier (4-digit number)"></td><td><textarea rows="1" maxlength="100" name="BT-47" id="BT-47" style="resize: vertical;"></textarea></td></tr></table></td>
+        <td class="usage-note"><em><strong>BT-47</strong>: If no identification scheme is specified, it<br>should be known by Buyer and Seller, e.g.<br>the identifier that is exclusively used in the<br>applicable legal environment.<br><br><strong>BT-47-1</strong>: If used, the identification scheme shall be<br>chosen from the entries of the list published<br>by the ISO/IEC 6523 maintenance agency.</em></td>
+      </tr>
+      <tr>
+        <td class="bt-id">BT-48</td>
+        <td class="bt-desc"><strong>Buyer VAT identifier</strong><br><span class="desc">The Buyer&#x27;s VAT identifier (also known as Buyer VAT identification number).</span></td>
+        <td><textarea rows="1" maxlength="100" name="BT-48" id="BT-48" style="resize: vertical;"></textarea></td>
+        <td class="usage-note"><em><strong>BT-48</strong>: VAT number prefixed by a country code<br>based on EN ISO 3166-1 &quot;Codes for the<br>representation of names of countries and<br>their subdivisions&quot;</em></td>
+      </tr>
+      <tr>
+        <td class="bt-id">BT-49<br>(BT-49-1)</td>
+        <td class="bt-desc"><strong>Buyer electronic address</strong><br><span class="desc">Identifies the Buyer&#x27;s electronic address to which the invoice is delivered. The identification scheme identifier of the Buyer electronic address.</span></td>
+        <td><table class="pair"><tr><td class="scheme-cell"><input type="text" inputmode="numeric" pattern="[0-9]{4}" maxlength="4" name="BT-49-1" id="BT-49-1" title="Scheme identifier (4-digit number)"></td><td><textarea rows="1" maxlength="100" name="BT-49" id="BT-49" style="resize: vertical;"></textarea></td></tr></table></td>
+        <td class="usage-note"><em><strong>BT-49-1</strong>: The scheme identifier shall be chosen from<br>a list to be maintained by the Connecting<br>Europe Facility.</em></td>
+      </tr>
+      <tr class="bg-header"><th colspan="4">BUYER POSTAL ADDRESS (BG-8)</th></tr>
+      <tr>
+        <td class="bt-id">BT-50</td>
+        <td class="bt-desc"><strong>Buyer address line 1</strong><br><span class="desc">The main address line in an address.</span></td>
+        <td><textarea rows="1" maxlength="100" name="BT-50" id="BT-50" style="resize: vertical;"></textarea></td>
+        <td class="usage-note"><em><strong>BT-50</strong>: Usually the street name and number or post<br>office box.</em></td>
+      </tr>
+      <tr>
+        <td class="bt-id secondary">BT-51</td>
+        <td class="bt-desc secondary"><strong>Buyer address line 2</strong><br><span class="desc">An additional address line in an address that can be used to give further details supplementing the main line.</span></td>
+        <td><textarea rows="1" maxlength="100" name="BT-51" id="BT-51" style="resize: vertical;"></textarea></td>
+        <td class="usage-note"></td>
+      </tr>
+      <tr>
+        <td class="bt-id secondary">BT-163</td>
+        <td class="bt-desc secondary"><strong>Buyer address line 3</strong><br><span class="desc">An additional address line in an address that can be used to give further details supplementing the main line.</span></td>
+        <td><textarea rows="1" maxlength="100" name="BT-163" id="BT-163" style="resize: vertical;"></textarea></td>
+        <td class="usage-note"></td>
+      </tr>
+      <tr>
+        <td class="bt-id">BT-52</td>
+        <td class="bt-desc"><strong>Buyer city</strong><br><span class="desc">The common name of the city, town or village, where the Buyer&#x27;s address is located.</span></td>
+        <td><textarea rows="1" maxlength="100" name="BT-52" id="BT-52" style="resize: vertical;"></textarea></td>
+        <td class="usage-note"></td>
+      </tr>
+      <tr>
+        <td class="bt-id">BT-53</td>
+        <td class="bt-desc"><strong>Buyer post code</strong><br><span class="desc">The identifier for an addressable group of properties according to the relevant postal service.</span></td>
+        <td><textarea rows="1" maxlength="100" name="BT-53" id="BT-53" style="resize: vertical;"></textarea></td>
+        <td class="usage-note"><em><strong>BT-53</strong>: Such as a ZIP code or a post code.</em></td>
+      </tr>
+      <tr>
+        <td class="bt-id">BT-54</td>
+        <td class="bt-desc"><strong>Buyer country subdivision</strong><br><span class="desc">The subdivision of a country.</span></td>
+        <td><textarea rows="1" maxlength="100" name="BT-54" id="BT-54" style="resize: vertical;"></textarea></td>
+        <td class="usage-note"><em><strong>BT-54</strong>: Such as a region, a county, a state, a<br>province, etc.</em></td>
+      </tr>
+      <tr>
+        <td class="bt-id">BT-55</td>
+        <td class="bt-desc"><strong>Buyer country code</strong><br><span class="desc">A code that identifies the country.</span></td>
+        <td><textarea rows="1" maxlength="100" name="BT-55" id="BT-55" style="resize: vertical;"></textarea></td>
+        <td class="usage-note"><em><strong>BT-55</strong>: The lists of valid countries are registered<br>with the EN ISO 3166-1 Maintenance<br>agency, “Codes for the representation of<br>names of countries and their subdivisions”.</em></td>
+      </tr>
+      <tr class="bg-header"><th colspan="4">BUYER CONTACT (BG-9)</th></tr>
+      <tr>
+        <td class="bt-id">BT-56</td>
+        <td class="bt-desc"><strong>Buyer contact point</strong><br><span class="desc">A contact point for a legal entity or person.</span></td>
+        <td><textarea rows="1" maxlength="100" name="BT-56" id="BT-56" style="resize: vertical;"></textarea></td>
+        <td class="usage-note"><em><strong>BT-56</strong>: Such as person name, contact identification,<br>department or office identification.</em></td>
+      </tr>
+      <tr>
+        <td class="bt-id">BT-57</td>
+        <td class="bt-desc"><strong>Buyer contact telephone number</strong><br><span class="desc">A phone number for the contact point.</span></td>
+        <td><textarea rows="1" maxlength="100" name="BT-57" id="BT-57" style="resize: vertical;"></textarea></td>
+        <td class="usage-note"></td>
+      </tr>
+      <tr>
+        <td class="bt-id">BT-58</td>
+        <td class="bt-desc"><strong>Buyer contact email address</strong><br><span class="desc">An e-mail address for the contact point.</span></td>
+        <td><textarea rows="1" maxlength="100" name="BT-58" id="BT-58" style="resize: vertical;"></textarea></td>
+        <td class="usage-note"></td>
+      </tr>
+      </tbody>
+    </table>
+</form>
+<script>
+(function () {
+  var STORAGE_KEY = 'en16931-seller-buyer-form';
+
+  function storageAvailable() {
+    try {
+      var t = '__test__';
+      localStorage.setItem(t, t);
+      localStorage.removeItem(t);
+      return true;
+    } catch (e) {
+      return false;
+    }
+  }
+
+  var canStore = storageAvailable();
+  var status = document.getElementById('save-status');
+
+  function fields() {
+    return document.querySelectorAll('form textarea[name], form input[name]');
+  }
+
+  function save() {
+    if (!canStore) return;
+    var data = {};
+    fields().forEach(function (el) { data[el.name] = el.value; });
+    data['_savedAt'] = new Date().toISOString();
+    try {
+      localStorage.setItem(STORAGE_KEY, JSON.stringify(data));
+      if (status) status.textContent = 'Saved ' + new Date().toLocaleTimeString();
+    } catch (e) {
+      if (status) status.textContent = 'Save failed: ' + e.message;
+    }
+  }
+
+  function load() {
+    if (!canStore) {
+      if (status) status.textContent = 'Saving unavailable for this page origin';
+      return;
+    }
+    var raw = localStorage.getItem(STORAGE_KEY);
+    if (!raw) return;
+    try {
+      var data = JSON.parse(raw);
+      fields().forEach(function (el) {
+        if (data[el.name] !== undefined) el.value = data[el.name];
+      });
+      if (status && data['_savedAt']) {
+        status.textContent = 'Restored values saved ' + new Date(data['_savedAt']).toLocaleString();
+      }
+    } catch (e) { /* ignore corrupt data */ }
+  }
+
+  function exportJson() {
+    var data = {};
+    fields().forEach(function (el) { data[el.name] = el.value; });
+    var blob = new Blob([JSON.stringify(data, null, 2)], { type: 'application/json' });
+    var a = document.createElement('a');
+    a.href = URL.createObjectURL(blob);
+    a.download = 'seller-buyer-values.json';
+    a.click();
+    URL.revokeObjectURL(a.href);
+  }
+
+  function importJson(file) {
+    var reader = new FileReader();
+    reader.onload = function () {
+      try {
+        var data = JSON.parse(reader.result);
+        fields().forEach(function (el) {
+          if (data[el.name] !== undefined) el.value = data[el.name];
+        });
+        save();
+        if (status) status.textContent = 'Imported ' + file.name;
+      } catch (e) {
+        if (status) status.textContent = 'Import failed: ' + e.message;
+      }
+    };
+    reader.readAsText(file);
+  }
+
+  function clearSaved() {
+    if (!canStore) return;
+    localStorage.removeItem(STORAGE_KEY);
+    fields().forEach(function (el) { el.value = ''; });
+    if (status) status.textContent = 'Cleared';
+  }
+
+  // auto-save on any change (debounced)
+  var timer = null;
+  document.addEventListener('input', function () {
+    clearTimeout(timer);
+    timer = setTimeout(save, 500);
+  });
+
+  load();
+
+  var bar = document.getElementById('save-bar');
+  var btnExport = document.createElement('button');
+  btnExport.type = 'button';
+  btnExport.textContent = 'Export as JSON';
+  btnExport.onclick = exportJson;
+  var fileInput = document.createElement('input');
+  fileInput.type = 'file';
+  fileInput.accept = '.json,application/json';
+  fileInput.style.display = 'none';
+  fileInput.onchange = function () {
+    if (fileInput.files.length) importJson(fileInput.files[0]);
+    fileInput.value = '';
+  };
+  var btnImport = document.createElement('button');
+  btnImport.type = 'button';
+  btnImport.textContent = 'Import JSON';
+  btnImport.onclick = function () { fileInput.click(); };
+  bar.appendChild(fileInput);
+  bar.appendChild(btnImport);
+  var btnClear = document.createElement('button');
+  btnClear.type = 'button';
+  btnClear.textContent = 'Clear saved values';
+  btnClear.onclick = clearSaved;
+  bar.appendChild(btnExport);
+  bar.appendChild(btnClear);
+})();
+</script>
+
+</body>
+</html>
