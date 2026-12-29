@@ -26,7 +26,7 @@ Buyer|FI12345671|Ostaja Finland Oy|FI|FI|Helsinki|9913:001110-vidapilot.FI123456
 Buyer|NO234567896MVA|Kjøper Norge AS|NO|NO|Oslo|9913:001110-vidapilot.NO234567896MVA
 Buyer|ATU12345679|Österr. Abnehmer GmbH|AT|AT|Wien|9913:001110-vidapilot.ATU12345679
 Buyer|DK12345674|Køber Danmark ApS|DK|DK|København|9913:001110-vidapilot.DK12345674
-Buyer|SE553456789101|Köpare Sverige AB|SE|SE|Stockholm|9913:001110-vidapilot.SE553456789101
+Buyer|SE553456789501|Köpare Sverige AB|SE|SE|Stockholm|9913:001110-vidapilot.SE553456789501
 Buyer|BE0765432146|Belga Aankoper / Belga Acheteur BV/SRL|BE|BE|Bruxelles|9913:001110-vidapilot.BE0765432146
 Buyer|IE1234567FA|Dublin Purchasing Ltd|IE|IE|Dublin 2|9913:001110-vidapilot.IE1234567FA
 Buyer||Larry Importer, Inc.|US||San Mateo|9913:001110-vidapilot.0012345000010

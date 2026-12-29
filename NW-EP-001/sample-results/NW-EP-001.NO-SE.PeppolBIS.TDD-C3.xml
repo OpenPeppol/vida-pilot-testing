@@ -2,9 +2,9 @@
 <pxs:TaxData xmlns:cac="urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2" xmlns:pxs="urn:peppol:schema:vida-taxdata:1.0" xmlns:cbc="urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2">
   <cbc:CustomizationID>urn:peppol:taxdata:vida-1</cbc:CustomizationID>
   <cbc:ProfileID>urn:peppol:taxreporting</cbc:ProfileID>
-  <cbc:UUID>473bab0c-9274-4d97-ae8b-561dc2cd610d</cbc:UUID>
-  <cbc:IssueDate>2026-12-01</cbc:IssueDate>
-  <cbc:IssueTime>16:24:18.834+01:00</cbc:IssueTime>
+  <cbc:UUID>240e9782-d511-4467-b050-2f49414994c7</cbc:UUID>
+  <cbc:IssueDate>2026-12-29</cbc:IssueDate>
+  <cbc:IssueTime>14:51:58.223+01:00</cbc:IssueTime>
   <pxs:TaxDataTypeCode>S</pxs:TaxDataTypeCode>
   <pxs:DocumentScope>IC</pxs:DocumentScope>
   <pxs:ReporterRole>C3</pxs:ReporterRole>
@@ -60,7 +60,7 @@ This invoice is customized to be sent to an 'always rejecting' receiver.</cbc:No
             </cac:Country>
           </cac:PostalAddress>
           <cac:PartyTaxScheme>
-            <cbc:CompanyID>SE553456789101</cbc:CompanyID>
+            <cbc:CompanyID>SE553456789501</cbc:CompanyID>
             <cac:TaxScheme>
               <cbc:ID>VAT</cbc:ID>
             </cac:TaxScheme>

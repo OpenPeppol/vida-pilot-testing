@@ -63,7 +63,7 @@ This invoice is customized to be sent to an 'always rejecting' receiver.</xr:Inv
       <xr:Buyer_trading_name xr:id="BT-45"
                              xr:src="/Invoice/cac:AccountingCustomerParty/cac:Party/cac:PartyName/cbc:Name">Köpare Sverige</xr:Buyer_trading_name>
       <xr:Buyer_VAT_identifier xr:id="BT-48"
-                               xr:src="/Invoice/cac:AccountingCustomerParty/cac:Party/cac:PartyTaxScheme/cbc:CompanyID">SE553456789101</xr:Buyer_VAT_identifier>
+                               xr:src="/Invoice/cac:AccountingCustomerParty/cac:Party/cac:PartyTaxScheme/cbc:CompanyID">SE553456789501</xr:Buyer_VAT_identifier>
       <xr:Buyer_electronic_address xr:id="BT-49"
                                    xr:src="/Invoice/cac:AccountingCustomerParty/cac:Party/cbc:EndpointID"
                                    scheme_identifier="9913">001110-vidapilot.rejecting-c3</xr:Buyer_electronic_address>

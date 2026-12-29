@@ -2,9 +2,9 @@
 <pxs:TaxData xmlns:cac="urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2" xmlns:pxs="urn:peppol:schema:vida-taxdata:1.0" xmlns:cbc="urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2">
   <cbc:CustomizationID>urn:peppol:taxdata:vida-1</cbc:CustomizationID>
   <cbc:ProfileID>urn:peppol:taxreporting</cbc:ProfileID>
-  <cbc:UUID>4107f2a2-30a0-43c7-9607-9e74a3fa112c</cbc:UUID>
-  <cbc:IssueDate>2026-12-01</cbc:IssueDate>
-  <cbc:IssueTime>16:25:53.974+01:00</cbc:IssueTime>
+  <cbc:UUID>92cdae15-a598-44dd-816a-19717bb4e592</cbc:UUID>
+  <cbc:IssueDate>2026-12-29</cbc:IssueDate>
+  <cbc:IssueTime>14:54:13.186+01:00</cbc:IssueTime>
   <pxs:TaxDataTypeCode>S</pxs:TaxDataTypeCode>
   <pxs:DocumentScope>IC</pxs:DocumentScope>
   <pxs:ReporterRole>C3</pxs:ReporterRole>
@@ -13,7 +13,7 @@
     <cbc:Name>Skatteverket</cbc:Name>
   </pxs:TaxAuthority>
   <pxs:ReportingParty>
-    <cbc:EndpointID schemeID="9913">001110-vidapilot.se553456789101</cbc:EndpointID>
+    <cbc:EndpointID schemeID="9913">001110-vidapilot.se553456789501</cbc:EndpointID>
   </pxs:ReportingParty>
   <pxs:ReceivingParty>
     <cbc:EndpointID schemeID="0242">000969-vidapilot.tax_se</cbc:EndpointID>
@@ -60,7 +60,7 @@ This invoice is customized to be invalid, triggering validation failures.</cbc:N
             </cac:Country>
           </cac:PostalAddress>
           <cac:PartyTaxScheme>
-            <cbc:CompanyID>SE553456789101</cbc:CompanyID>
+            <cbc:CompanyID>SE553456789501</cbc:CompanyID>
             <cac:TaxScheme>
               <cbc:ID>VAT</cbc:ID>
             </cac:TaxScheme>

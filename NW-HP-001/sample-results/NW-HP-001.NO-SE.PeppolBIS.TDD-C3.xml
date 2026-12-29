@@ -2,9 +2,9 @@
 <pxs:TaxData xmlns:pxs="urn:peppol:schema:vida-taxdata:1.0" xmlns:cac="urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2" xmlns:cbc="urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2">
   <cbc:CustomizationID>urn:peppol:taxdata:vida-1</cbc:CustomizationID>
   <cbc:ProfileID>urn:peppol:taxreporting</cbc:ProfileID>
-  <cbc:UUID>94e9b428-38b5-48ea-bb13-fd8fe7191d58</cbc:UUID>
-  <cbc:IssueDate>2026-12-01</cbc:IssueDate>
-  <cbc:IssueTime>16:19:10.592+01:00</cbc:IssueTime>
+  <cbc:UUID>9fcf1e21-9b94-468f-be0c-b96aa182230c</cbc:UUID>
+  <cbc:IssueDate>2026-12-29</cbc:IssueDate>
+  <cbc:IssueTime>14:50:19.933+01:00</cbc:IssueTime>
   <pxs:TaxDataTypeCode>S</pxs:TaxDataTypeCode>
   <pxs:DocumentScope>IC</pxs:DocumentScope>
   <pxs:ReporterRole>C3</pxs:ReporterRole>
@@ -13,7 +13,7 @@
     <cbc:Name>Skatteverket</cbc:Name>
   </pxs:TaxAuthority>
   <pxs:ReportingParty>
-    <cbc:EndpointID schemeID="9913">001110-vidapilot.se553456789101</cbc:EndpointID>
+    <cbc:EndpointID schemeID="9913">001110-vidapilot.se553456789501</cbc:EndpointID>
   </pxs:ReportingParty>
   <pxs:ReceivingParty>
     <cbc:EndpointID schemeID="0242">000969-vidapilot.tax_se</cbc:EndpointID>
@@ -59,7 +59,7 @@ As such, the seller and buyer are located in two different EU member states.</cb
             </cac:Country>
           </cac:PostalAddress>
           <cac:PartyTaxScheme>
-            <cbc:CompanyID>SE553456789101</cbc:CompanyID>
+            <cbc:CompanyID>SE553456789501</cbc:CompanyID>
             <cac:TaxScheme>
               <cbc:ID>VAT</cbc:ID>
             </cac:TaxScheme>
