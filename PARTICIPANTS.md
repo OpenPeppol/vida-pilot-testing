@@ -8,7 +8,7 @@ Active participation in the Pilot activities may vary from sprint to sprint.
 
 ## Conformant Service Providers
 
-| Service Provider Name  | Main ID | Role  | Contact Name          | 
+| Service Provider Name  | Main ID| Role  | Contact Name          | 
 |------------------------|--------|-------|-----------------------|
 | Billit                 | 000076 | C2/C3 | Dirk Willekens        | 
 | Pagero/Thomson Reuters | 000088 | C2/C3 | Kristina Groot-Jensen | 
@@ -31,7 +31,7 @@ Active participation in the Pilot activities may vary from sprint to sprint.
 
 ## Tax Administrations
 
-| Tax Administration     | Main ID   | Role | Contact Name          | 
+| Tax Administration     | Main ID| Role | Contact Name          | 
 |------------------------|--------|------|-----------------------|
 | AT - Austria           | 001067 | C5   |                       | 
 | DK - Denmark           | 000152 | C5   |                       | 
@@ -39,6 +39,7 @@ Active participation in the Pilot activities may vary from sprint to sprint.
 | NO - Norway            | 001111 | C5   |                       | 
 | BE - Belgium           | 001104 | C5   |                       | 
 | IE - Ireland           | 000971 | C5   |                       | 
+| ES-SS - Gipuzkoa       | 001111 | C5   |                       | 
 
 ## Peppol Playground
 
